@@ -1,6 +1,6 @@
 # Seismicity of Venezuela, 1990–2026
 
-![Seismicity map of Venezuela](Mapa_Sismos_Vzla_listo.png)
+![Seismicity map of Venezuela](Mapa%20Sismos%20Vzla%20listo.png)
 
 Map of earthquakes with magnitude ≥ 4.5 (1990–2026) in Venezuela and the surrounding region, overlaid with active faults. My first seismic mapping project, built in QGIS.
 
